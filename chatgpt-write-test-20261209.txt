@@ -1,1 +1,2 @@
 Temporary write test.
+Append test successful.
