@@ -1,0 +1,3 @@
+# WillingLink Reddit research archive
+
+Machine-readable research archive. Each monitoring run writes a separate Markdown report under reports/YYYY-MM-DD/HHMM.md (UTC). Each case includes Reddit parent ID, canonical URL, publication and observation dates, factual summary, visible comments, unresolved coordination needs, proposed intervention, uncertainty and related IDs. Distinguish new cases from material updates. Read prior reports and index before writing; never overwrite historical reports. Public repository: store only public-source summaries, no private user information, credentials or unnecessary personal identifiers. Do not reproduce entire Reddit posts. The index is a convenience; reports are the authoritative record.
